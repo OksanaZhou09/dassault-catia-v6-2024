@@ -66,3 +66,4 @@ Yes, the Generative Shape Design workbench runs on Windows 10/11 and covers wire
 Catia is a registered trademark of Dassault Systemes. All product names and logos belong to their respective owners. This page is an informational quick-start reference only and is not affiliated with Dassault Systemes.
 
 <!-- m:bc646124f6 -->
+
